@@ -1,10 +1,15 @@
 Tracer supports various transports for querying spans and traces. Multiple query transports can be active at the same time.
 
-# http
+# Transports
+
+- [http](#http)
+- [zipkinhttp](#zipkinhttp)
+
+## http
 
 The `http` query transport provides a JSON over HTTP API. 
 
-## Configuration
+### Configuration
 
 An example configuration looks like this:
 
@@ -13,11 +18,11 @@ An example configuration looks like this:
 listen = ":9998"
 ```
 
-# zipkinhttp
+## zipkinhttp
 
 The `zipkinhttp` query transport emulates the Zipkin v1 API, which provides JSON over HTTP. This transport is useful for use with existing tools written for Zipkin, such as the zipkin-ui web frontend that Tracer currently uses.
 
-## Configuration
+### Configuration
 
 An example configuration looks like this:
 
